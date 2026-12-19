@@ -1,8 +1,7 @@
 package com.dsh.transcend.item;
 
 import net.minecraft.world.item.Item;
-import net.minecraft.world.item.PickaxeItem;
-import net.minecraft.world.item.Tiers;
+import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.neoforged.neoforge.registries.DeferredHolder;
 import com.dsh.transcend.TranscendMod;
@@ -10,11 +9,10 @@ import com.dsh.transcend.TranscendMod;
 public class ModItems {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(TranscendMod.MOD_ID);
 
-    public static final DeferredHolder<Item, PickaxeItem> TRANSCEND_PICKAXE =
-        ITEMS.register("transcendence_pickaxe", () -> new PickaxeItem(
-            Tiers.NETHERITE,
+    public static final DeferredItem<Item> TRANSCEND_PICKAXE =
+        ITEMS.register("transcendence_pickaxe", () -> new Item(
             new Item.Properties()
-                .attributes(PickaxeItem.createAttributes(Tiers.NETHERITE, 8, -3.0f))
+                .pickaxe(net.minecraft.world.item.ToolMaterial.NETHERITE, 8, -3.0f)
                 .durability(6767)
         ));
 
