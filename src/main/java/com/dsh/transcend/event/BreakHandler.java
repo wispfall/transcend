@@ -23,11 +23,17 @@ public class BreakHandler {
         Blocks.STRUCTURE_BLOCK, Blocks.JIGSAW
     ).stream().map(b -> BuiltInRegistries.BLOCK.getKey(b)).collect(Collectors.toUnmodifiableSet());
 
+    @SubscribeEvent event.getPos().getY() + 
+                        0.5, 
+                        event.getPos().getZ() + 
+                        0.5, new 
+                        net.minecraft.world.item.ItemStack(item)));
     @SubscribeEvent
     public static void onBlockBreak(BlockDropsEvent event) {
         if (!(event.getLevel() instanceof ServerLevel level)) return;
-        var player = event.getBreaker();
-        if (player == null) return;
+
+        var breaker = event.getBreaker();
+        if (!(breaker instanceof Player player)) return;
         if (!player.getMainHandItem().is(ModItems.TRANSCEND_PICKAXE.get())) return;
 
         var block = event.getState().getBlock();
@@ -36,9 +42,10 @@ public class BreakHandler {
             event.getDrops().clear();
             var item = block.asItem();
             if (item != net.minecraft.world.item.Items.AIR) {
-                event.getDrops().add(new net.minecraft.world.entity.item.ItemEntity(
-                    level, event.getPos().getX() + 0.5, event.getPos().getY() + 0.5, event.getPos().getZ() + 0.5,
-                    new net.minecraft.world.item.ItemStack(item)));
+                event.getDrops().add(new net.minecraft.world.item.ItemEntity(
+                        level, event.getPos().getX() + 0.5,
+                        event.getPos().getY() + 0.5, event.getPos().getZ() + 0.5,
+                        new net.minecraft.world.item.ItemStack(item)));
             }
         }
     }
