@@ -24,11 +24,6 @@ public class BreakHandler {
         Blocks.STRUCTURE_BLOCK, Blocks.JIGSAW
     ).stream().map(b -> BuiltInRegistries.BLOCK.getKey(b)).collect(Collectors.toUnmodifiableSet());
 
-    @SubscribeEvent event.getPos().getY() + 
-                        0.5, 
-                        event.getPos().getZ() + 
-                        0.5, new 
-                        net.minecraft.world.item.ItemStack(item)));
     @SubscribeEvent
     public static void onBlockBreak(BlockDropsEvent event) {
         if (!(event.getLevel() instanceof ServerLevel level)) return;
@@ -51,3 +46,4 @@ public class BreakHandler {
         }
     }
 }
+
