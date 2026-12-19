@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["FNF", "NCN", "FNF"],
+  "key": {
+    "F": { "item": "transcendence:transcendence_fragment" },
+    "N": { "item": "minecraft:netherite_ingot" },
+    "C": { "item": "minecraft:crying_obsidian" }
+  },
+  "result": { "id": "transcendence:transcendence_smithing_template", "count": 1 }
+}

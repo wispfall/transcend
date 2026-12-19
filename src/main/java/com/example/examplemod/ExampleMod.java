@@ -1,5 +1,7 @@
 package com.example.examplemod;
 
+import com.dsh.transcend.item.ModItems;
+
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -104,10 +106,15 @@ public class ExampleMod {
         Config.ITEM_STRINGS.get().forEach((item) -> LOGGER.info("ITEM >> {}", item));
     }
 
-    // Add the example block item to the building blocks tab
+    // Add Transcend items to the vanilla creative tabs
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
-        if (event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {
-            event.accept(EXAMPLE_BLOCK_ITEM);
+        if (event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) {
+            event.accept(ModItems.TRANSCEND_PICKAXE.get());
+        }
+        if (event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
+            event.accept(ModItems.TRANSCEND_FRAGMENT.get());
+            event.accept(ModItems.TRANSCENDENCE_SMITHING_TEMPLATE.get());
+            event.accept(ModItems.SOMETHING_BEYOND.get());
         }
     }
 
