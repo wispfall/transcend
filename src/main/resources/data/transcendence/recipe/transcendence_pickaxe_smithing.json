@@ -1,7 +1,7 @@
 {
   "type": "minecraft:smithing_transform",
-  "template": { "item": "transcendence:transcendence_smithing_template" },
-  "base": { "item": "minecraft:netherite_pickaxe" },
-  "addition": { "item": "transcendence:something_beyond" },
+  "template": "transcendence:transcendence_smithing",
+  "base": "minecraft:netherite_pickaxe",
+  "addition": "transcendence:something_beyond",
   "result": { "id": "transcendence:transcendence_pickaxe", "count": 1 }
 }

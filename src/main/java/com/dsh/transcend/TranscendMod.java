@@ -1,8 +1,9 @@
 package com.dsh.transcend;
 
+import com.dsh.transcend.item.ModCreativeTabs;
+import com.dsh.transcend.item.ModItems;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
-import com.dsh.transcend.item.ModItems;
 
 @Mod(TranscendMod.MOD_ID)
 public class TranscendMod {
@@ -10,5 +11,6 @@ public class TranscendMod {
 
     public TranscendMod(IEventBus modEventBus) {
         ModItems.ITEMS.register(modEventBus);
+        ModCreativeTabs.TABS.register(modEventBus);
     }
 }

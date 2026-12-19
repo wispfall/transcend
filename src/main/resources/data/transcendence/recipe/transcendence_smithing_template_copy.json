@@ -1,9 +1,6 @@
 {
-  "type": "minecraft:crafting_shaped",
-  "pattern": ["CCC", "CTC", "CCC"],
-  "key": {
-    "C": { "item": "minecraft:crying_obsidian" },
-    "T": { "item": "transcendence:transcendence_smithing_template" }
-  },
-  "result": { "id": "transcendence:transcendence_smithing_template", "count": 2 }
+  "type": "minecraft:smithing_template",
+  "template": "transcendence:transcendence_smithing",
+  "base": "minecraft:crying_obsidian",
+  "addition": "minecraft:crying_obsidian"
 }

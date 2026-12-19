@@ -1,10 +1,11 @@
 {
   "type": "minecraft:crafting_shaped",
+  "category": "misc",
   "pattern": ["FFF", "DNF", "FFF"],
   "key": {
-    "F": { "item": "transcendence:transcendence_fragment" },
-    "N": { "item": "minecraft:netherite_ingot" },
-    "D": { "item": "minecraft:diamond" }
+    "F": "transcendence:transcendence_fragment",
+    "N": "minecraft:netherite_ingot",
+    "D": "minecraft:diamond"
   },
   "result": { "id": "transcendence:something_beyond", "count": 1 }
 }

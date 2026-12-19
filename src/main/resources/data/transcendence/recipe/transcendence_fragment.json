@@ -1,10 +1,11 @@
 {
   "type": "minecraft:crafting_shaped",
+  "category": "misc",
   "pattern": ["CCN", "CDN", "CNN"],
   "key": {
-    "C": { "item": "minecraft:crying_obsidian" },
-    "N": { "item": "minecraft:netherite_ingot" },
-    "D": { "item": "minecraft:diamond" }
+    "C": "minecraft:crying_obsidian",
+    "N": "minecraft:netherite_ingot",
+    "D": "minecraft:diamond"
   },
   "result": { "id": "transcendence:transcendence_fragment", "count": 1 }
 }
