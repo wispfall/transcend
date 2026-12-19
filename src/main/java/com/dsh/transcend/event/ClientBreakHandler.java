@@ -3,14 +3,13 @@ package com.dsh.transcend.event;
 import com.dsh.transcend.item.ModItems;
 import com.dsh.transcend.network.BreakProgressPayload;
 import net.minecraft.client.Minecraft;
-import net.minecraft.core.BlockPos;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.phys.BlockHitResult;
+import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
-import net.neoforged.api.distmarker.Dist;
 import net.neoforged.neoforge.client.event.ClientTickEvent;
-import net.neoforged.neoforge.network.PacketDistributor;
 
 @EventBusSubscriber(modid = "transcendence", value = Dist.CLIENT)
 public class ClientBreakHandler {
@@ -18,7 +17,7 @@ public class ClientBreakHandler {
     private static final int HOLD_TICKS = 200; // 10秒
     private static final int BREAKER_ID = 12345;
     private static int progress = 0;
-    private static BlockPos target = null;
+    private static net.minecraft.core.BlockPos target = null;
 
     @SubscribeEvent
     public static void onClientTick(ClientTickEvent.Post event) {
@@ -29,12 +28,11 @@ public class ClientBreakHandler {
                 && mc.hitResult instanceof BlockHitResult
                 && mc.player.getMainHandItem().is(ModItems.TRANSCEND_PICKAXE.get());
 
-        BlockPos pos = null;
+        net.minecraft.core.BlockPos pos = null;
         if (valid) {
             pos = ((BlockHitResult) mc.hitResult).getBlockPos();
             valid = BreakHandler.HARD_BLOCKS.contains(
-                    net.minecraft.core.registries.BuiltInRegistries.BLOCK
-                            .getKey(mc.level.getBlockState(pos).getBlock()));
+                    BuiltInRegistries.BLOCK.getKey(mc.level.getBlockState(pos).getBlock()));
         }
 
         if (!valid) {
@@ -55,7 +53,9 @@ public class ClientBreakHandler {
         mc.levelRenderer.destroyBlockProgress(BREAKER_ID, pos, Math.min(stage, 9));
 
         if (progress >= HOLD_TICKS) {
-            PacketDistributor.sendToServer(new BreakProgressPayload(pos));
+            if (mc.getConnection() != null) {
+                mc.getConnection().send(new BreakProgressPayload(pos));
+            }
             reset(mc);
         }
     }

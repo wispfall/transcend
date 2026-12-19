@@ -13,24 +13,22 @@ import net.minecraft.world.level.block.Blocks;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.event.level.BlockDropsEvent;
-import net.neoforged.neoforge.network.context.IPayloadContext;
-
-import java.util.Set;
-import java.util.stream.Collectors;
 
 @EventBusSubscriber(modid = "transcendence")
 public class BreakHandler {
 
-    public static final Set<ResourceLocation> HARD_BLOCKS = Set.of(
+    public static final java.util.Set<ResourceLocation> HARD_BLOCKS = java.util.Set.of(
             Blocks.BEDROCK, Blocks.END_PORTAL_FRAME, Blocks.END_PORTAL,
             Blocks.NETHER_PORTAL, Blocks.END_GATEWAY, Blocks.BARRIER,
             Blocks.REINFORCED_DEEPSLATE, Blocks.COMMAND_BLOCK,
             Blocks.CHAIN_COMMAND_BLOCK, Blocks.REPEATING_COMMAND_BLOCK,
             Blocks.STRUCTURE_BLOCK, Blocks.JIGSAW
-    ).stream().map(b -> BuiltInRegistries.BLOCK.getKey(b)).collect(Collectors.toUnmodifiableSet());
+    ).stream().map(b -> BuiltInRegistries.BLOCK.getKey(b)).collect(java.util.stream.Collectors.toUnmodifiableSet());
 
-    // 服务端：收到客户端的"挖满10秒"请求后验证并破坏
-    public static void handleBreakRequest(BreakProgressPayload payload, IPayloadContext context) {
+    // 服务端：收到"挖满10秒"请求后验证并破坏
+    // 注意：上下文类型用全限定名，不写 import，1.21.10 中该类位于 registration 包
+    public static void handleBreakRequest(BreakProgressPayload payload,
+            net.neoforged.neoforge.network.registration.IPatriotContext context) {
         context.enqueueWork(() -> {
             Player player = context.player();
             if (!(player.level() instanceof ServerLevel level)) return;
@@ -49,7 +47,7 @@ public class BreakHandler {
         });
     }
 
-    // 原有逻辑：破坏后的掉落处理（保留）
+    // 原有逻辑：破坏后的掉落处理
     @SubscribeEvent
     public static void onBlockBreak(BlockDropsEvent event) {
         if (!(event.getLevel() instanceof ServerLevel level)) return;
