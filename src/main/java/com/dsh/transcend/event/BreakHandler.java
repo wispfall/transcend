@@ -38,7 +38,7 @@ public class BreakHandler {
             event.getDrops().clear();
             var item = block.asItem();
             if (item != net.minecraft.world.item.Items.AIR) {
-                event.getDrops().add(new net.minecraft.world.item.ItemEntity(
+                event.getDrops().add(new net.minecraft.world.entity.item.ItemEntity(
                         level, event.getPos().getX() + 0.5,
                         event.getPos().getY() + 0.5, event.getPos().getZ() + 0.5,
                         new net.minecraft.world.item.ItemStack(item)));
