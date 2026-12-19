@@ -36,7 +36,7 @@ public class CauldronHandler {
 
         Player player = event.getEntity();
 
-        if (!level.isClientSide) {
+        if (!level.isClientSide()) {
             ServerLevel server = (ServerLevel) level;
 
             // 1. 消耗一格水：剩 0 格则退化为空炼药锅
