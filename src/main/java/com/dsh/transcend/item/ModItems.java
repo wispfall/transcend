@@ -27,14 +27,14 @@ public class ModItems {
 
     // ===== 超越盔甲材质（下界合金上位，附魔亲和 25 > 15，效率/保护更容易出高级）=====
     public static final ArmorMaterial TRANSCEND_MATERIAL = new ArmorMaterial(
-        Util.make(new EnumMap<>(ArmorType.class), map -> {
+        25,
+        Util.make(new EnumMap<ArmorType, Integer>(ArmorType.class), map -> {
             map.put(ArmorType.HELMET, 4);
             map.put(ArmorType.CHESTPLATE, 10);
             map.put(ArmorType.LEGGINGS, 8);
             map.put(ArmorType.BOOTS, 4);
             map.put(ArmorType.BODY, 10);
         }),
-        25,
         SoundEvents.ARMOR_EQUIP_NETHERITE,
         0.15F,
         0.0F,
