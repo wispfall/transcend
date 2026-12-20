@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "transcendence:transcendence_helmet",
+    "transcendence:transcendence_chestplate",
+    "transcendence:transcendence_leggings",
+    "transcendence:transcendence_boots"
+  ]
+}

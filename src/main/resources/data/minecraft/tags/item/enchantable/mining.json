@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "transcendence:transcendence_pickaxe",
+    "transcendence:transcendence_axe",
+    "transcendence:transcendence_shovel",
+    "transcendence:transcendence_hoe"
+  ]
+}
