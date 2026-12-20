@@ -7,7 +7,8 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.item.equipment.ArmorType;
 import net.minecraft.tags.ItemTags;
-import net.minecraft.world.level.block.BlockTags;
+import net.minecraft.tags.BlockTags;
+import net.minecraft.world.item.equipment.EquipmentAssets;
 import net.minecraft.world.item.equipment.ArmorMaterial;
 import net.minecraft.world.item.equipment.EquipmentAsset;
 import net.minecraft.world.item.Item;
@@ -38,7 +39,7 @@ public class ModItems {
         0.15F,
         0.0F,
         ItemTags.REPAIRS_DIAMOND_ARMOR,
-        ResourceKey.create(Registries.EQUIPMENT_ASSET,
+        ResourceKey.create(EquipmentAssets.RESOURCE_KEY,
             ResourceLocation.fromNamespaceAndPath("transcendence", "transcendence"))
     );
 
