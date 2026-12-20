@@ -1,0 +1,20 @@
+{
+  "display": {
+    "icon": {"id": "transcendence:transcendence_hoe"},
+    "title": "超越奉献",
+    "description": "锻造出超越锄头",
+    "frame": "challenge",
+    "background": "minecraft:textures/block/netherite_block.png",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "got_hoe": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": ["transcendence:transcendence_hoe"]}]
+      }
+    }
+  }
+}

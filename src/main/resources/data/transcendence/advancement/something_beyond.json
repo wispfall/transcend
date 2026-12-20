@@ -1,0 +1,20 @@
+{
+  "parent": "transcendence:transcendence_fragment",
+  "display": {
+    "icon": {"id": "transcendence:something_beyond"},
+    "title": "超越之物",
+    "description": "超越原初，铸就超越之物",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "got_beyond": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": ["transcendence:something_beyond"]}]
+      }
+    }
+  }
+}

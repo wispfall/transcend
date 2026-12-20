@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "transcendence:transcendence_smithing",
+  "base": "minecraft:netherite_axe",
+  "addition": "transcendence:something_beyond",
+  "result": {"id": "transcendence:transcendence_axe", "count": 1}
+}

@@ -1,0 +1,31 @@
+{
+  "parent": "transcendence:something_beyond",
+  "display": {
+    "icon": {"id": "transcendence:transcendence_chestplate"},
+    "title": "超越之人",
+    "description": "集齐超越头盔、胸甲、护腿与靴子",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "helmet": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {"items": [{"items": ["transcendence:transcendence_helmet"]}]}
+    },
+    "chestplate": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {"items": [{"items": ["transcendence:transcendence_chestplate"]}]}
+    },
+    "leggings": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {"items": [{"items": ["transcendence:transcendence_leggings"]}]}
+    },
+    "boots": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {"items": [{"items": ["transcendence:transcendence_boots"]}]}
+    }
+  },
+  "requirements": [["helmet"], ["chestplate"], ["leggings"], ["boots"]]
+}

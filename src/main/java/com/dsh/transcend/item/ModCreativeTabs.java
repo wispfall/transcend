@@ -20,6 +20,13 @@ public class ModCreativeTabs {
                         output.accept(ModItems.SOMETHING_BEYOND.get());
                         output.accept(ModItems.TRANSCENDENCE_SMITHING.get());
                         output.accept(ModItems.TRANSCEND_PICKAXE.get());
+                        output.accept(ModItems.TRANSCEND_AXE.get());
+                        output.accept(ModItems.TRANSCEND_SHOVEL.get());
+                        output.accept(ModItems.TRANSCEND_HOE.get());
+                        output.accept(ModItems.TRANSCEND_HELMET.get());
+                        output.accept(ModItems.TRANSCEND_CHESTPLATE.get());
+                        output.accept(ModItems.TRANSCEND_LEGGINGS.get());
+                        output.accept(ModItems.TRANSCEND_BOOTS.get());
                     })
                     .build());
 }
