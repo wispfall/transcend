@@ -2,6 +2,7 @@ package com.dsh.transcend.event;
 
 import com.dsh.transcend.item.ModItems;
 import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.item.ItemStack;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
@@ -20,8 +21,8 @@ public class TranscendArmorEvents {
     public static void onIncomingDamage(LivingIncomingDamageEvent event) {
         LivingEntity entity = event.getEntity();
         int count = 0;
-        for (ItemStack st : entity.getArmorSlots()) {
-            if (isTranscendArmor(st)) count++;
+        for (EquipmentSlot slot : new EquipmentSlot[]{EquipmentSlot.HEAD, EquipmentSlot.CHEST, EquipmentSlot.LEGS, EquipmentSlot.FEET}) {
+            if (isTranscendArmor(entity.getItemBySlot(slot))) count++;
         }
         if (count == 0) return;
 

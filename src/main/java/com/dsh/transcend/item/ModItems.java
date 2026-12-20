@@ -64,7 +64,7 @@ public class ModItems {
         13.5F,         // 挖掘速度 9×1.5
         6.0F,          // 攻击伤害加成 4×1.5
         22,            // 附魔亲和 15×1.5
-        ItemTags.REPAIRS_NETHERITE_TOOLS
+        ItemTags.REPAIRS_NETHERITE_ARMOR
     );
 
     // ===== 工具（镐子保持独立数值，不吃1.5倍）=====
