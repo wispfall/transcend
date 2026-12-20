@@ -39,7 +39,7 @@ public class ModItems {
         0.15F,
         0.0F,
         ItemTags.REPAIRS_DIAMOND_ARMOR,
-        ResourceKey.create(EquipmentAssets.RESOURCE_KEY,
+        ResourceKey.create(EquipmentAssets.ROOT_ID,
             ResourceLocation.fromNamespaceAndPath("transcendence", "transcendence"))
     );
 
