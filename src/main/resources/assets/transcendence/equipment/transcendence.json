@@ -1,0 +1,11 @@
+{
+  "layers": {
+    "humanoid": [
+      {"texture": "transcendence:transcendence"},
+      {"texture": "transcendence:transcendence", "dyeable": false}
+    ],
+    "humanoid_leggings": [
+      {"texture": "transcendence:transcendence"}
+    ]
+  }
+}

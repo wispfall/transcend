@@ -21,6 +21,7 @@ public class ModCreativeTabs {
                         output.accept(ModItems.TRANSCENDENCE_SMITHING.get());
                         output.accept(ModItems.TRANSCEND_PICKAXE.get());
                         output.accept(ModItems.TRANSCEND_AXE.get());
+                        output.accept(ModItems.TRANSCEND_SWORD.get());
                         output.accept(ModItems.TRANSCEND_SHOVEL.get());
                         output.accept(ModItems.TRANSCEND_HOE.get());
                         output.accept(ModItems.TRANSCEND_HELMET.get());
