@@ -40,7 +40,7 @@ public class ModItems {
         ItemTags.REPAIRS_DIAMOND_ARMOR,
         ResourceKey.create(Registries.EQUIPMENT_ASSET,
             ResourceLocation.fromNamespaceAndPath("transcendence", "transcendence"))
-    )
+    );
 
     private static Item.Properties props(String name) {
         return new Item.Properties().setId(ResourceKey.create(Registries.ITEM,
