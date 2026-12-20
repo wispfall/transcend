@@ -35,6 +35,7 @@ public class ModItems {
             map.put(ArmorType.BOOTS, 4);
             map.put(ArmorType.BODY, 10);
         }),
+        25,
         SoundEvents.ARMOR_EQUIP_NETHERITE,
         0.15F,
         0.0F,
