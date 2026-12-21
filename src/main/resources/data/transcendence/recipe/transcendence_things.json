@@ -7,5 +7,5 @@
     "N": "minecraft:netherite_ingot",
     "D": "minecraft:diamond"
   },
-  "result": { "id": "transcendence:something_beyond", "count": 1 }
+  "result": { "id": "transcendence:transcendence_things", "count": 1 }
 }

@@ -1,7 +1,7 @@
 {
   "parent": "transcendence:transcendence_fragment",
   "display": {
-    "icon": {"id": "transcendence:something_beyond"},
+    "icon": {"id": "transcendence:transcendence_things"},
     "title": "超越之物",
     "description": "超越原初，铸就超越之物",
     "frame": "challenge",
@@ -13,7 +13,7 @@
     "got_beyond": {
       "trigger": "minecraft:inventory_changed",
       "conditions": {
-        "items": [{"items": ["transcendence:something_beyond"]}]
+        "items": [{"items": ["transcendence:transcendence_things"]}]
       }
     }
   }

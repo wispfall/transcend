@@ -54,7 +54,7 @@ public class ModItems {
         ITEMS.registerSimpleItem("transcendence_fragment");
 
     public static final DeferredItem<Item> SOMETHING_BEYOND =
-        ITEMS.registerSimpleItem("something_beyond");
+        ITEMS.registerSimpleItem("transcendence_things");
 
     public static final DeferredItem<Item> TRANSCENDENCE_SMITHING =
         ITEMS.registerSimpleItem("transcendence_smithing");

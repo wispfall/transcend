@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "transcendence:item/something_beyond"
+    "layer0": "transcendence:item/transcendence_things"
   }
 }

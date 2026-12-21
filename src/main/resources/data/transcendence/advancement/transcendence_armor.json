@@ -1,5 +1,5 @@
 {
-  "parent": "transcendence:something_beyond",
+  "parent": "transcendence:transcendence_things",
   "display": {
     "icon": {"id": "transcendence:transcendence_chestplate"},
     "title": "超越之人",

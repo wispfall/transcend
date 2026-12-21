@@ -2,6 +2,6 @@
   "type": "minecraft:smithing_transform",
   "template": "transcendence:transcendence_smithing",
   "base": "minecraft:netherite_leggings",
-  "addition": "transcendence:something_beyond",
+  "addition": "transcendence:transcendence_things",
   "result": {"id": "transcendence:transcendence_leggings", "count": 1}
 }
